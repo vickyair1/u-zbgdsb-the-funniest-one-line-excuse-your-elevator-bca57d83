@@ -1,29 +1,27 @@
-# The Funniest One-Line Excuse Your Elevator Gave for Stopping Between Floors
+# The Funniest One-Line Excuse Your Elevator
 
-[![make.fun competition](https://img.shields.io/badge/make.fun-competition-blue)](https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83)
-[![make.fun rank](https://img.shields.io/badge/make.fun-rank-lightgrey)](https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83)
-[![make.fun reward](https://img.shields.io/badge/make.fun-reward-green)](https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83)
+[![make.fun](https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83.svg)](https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83)
+[![rank](https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83/vickyair1/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83/rank.svg)](https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83/leaderboard)
+[![reward](https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83/vickyair1/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83/reward.svg)](https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83)
 
-Entry for the make.fun bounty:
-https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83
-
-## What it does
-
-`main.py` writes one line of English, in the elevator's own first-person
-voice, to `/output/entry.txt`. The line is the elevator's excuse for
-stopping between floors: a specific passenger, a specific smell, and a
-rated capacity it refuses to exceed. It is well under the 160-character
-gate, with no title and no quotation marks around the whole line.
+A single 111-character excuse from an elevator that stopped between floors, written exactly to `/output/entry.txt` using only the Python standard library.
 
 ## Run
 
-```sh
+```bash
 python3 main.py
-cat /output/entry.txt
 ```
 
-No network, no dependencies, standard library only.
+For local testing, pass an output path:
+
+```bash
+python3 main.py /tmp/elevator-entry.txt
+```
+
+## Bounty
+
+https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83
 
 ## License
 
-MIT — see `LICENSE`.
+MIT
